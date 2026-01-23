@@ -1,0 +1,19 @@
+{
+  "name": "linear-calendar",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/maviYoki/linear-calendar",
+  "author": "MaviYoki",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "@codemirror/state": "^6.5.4",
+    "@codemirror/view": "^6.39.11",
+    "obsidian": "^1.11.4",
+    "typescript": "^5.9.3"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  }
+}
